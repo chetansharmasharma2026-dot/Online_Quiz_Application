@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Master - Online Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quiz-container">
+    <header class="quiz-header">
+      <div class="logo">QM</div>
+      <div>
+        <h1>Quiz Master</h1>
+        <p>Test your knowledge with a quick quiz</p>
+      </div>
+    </header>
+
+    <section class="quiz-info">
+      <span>General Knowledge Quiz</span>
+      <span id="progress">5 Questions</span>
+    </section>
+
+    <form id="quiz-form">
+      <div id="questions"></div>
+      <button type="submit" class="btn submit-btn" id="submit-btn">Submit Quiz</button>
+    </form>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <h2>Quiz Completed!</h2>
+      <p id="score-text"></p>
+      <p id="result-message"></p>
+      <button type="button" class="btn restart-btn" id="restart-btn">Restart Quiz</button>
+    </section>
+
+    <footer>Made with HTML, CSS &amp; JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
